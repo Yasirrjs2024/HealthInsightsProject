@@ -17,5 +17,7 @@ Database: MySQL
 
 How to Run Locally:
 1️⃣ Backend: Run Spring Boot at http://localhost:8080
+
 2️⃣ Frontend: Start React app at http://localhost:3000
+
 3️⃣ ML API: Flask ML model runs on http://localhost:8081/predict
