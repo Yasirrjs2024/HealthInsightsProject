@@ -1,0 +1,29 @@
+/* ViewLogs.css */
+.view-logs {
+    width: 80%;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.log-controls {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+th {
+    background: #f4f4f4;
+    font-weight: bold;
+}
+tbody tr:hover {
+    background: #f9f9f9;
+}

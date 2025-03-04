@@ -1,0 +1,61 @@
+/* MessageBox.css */
+.message-box-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+.message-box {
+    background-color: #fff;
+    border: 7px solid darkgreen;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 4);
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+.message-box-titlebar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    background-color: lightcyan;
+}
+.info-icon {
+    color: #007bff;
+    font-size: 24px;
+    margin-right: 10px;
+}
+.message-box-title {
+    font-size: 28px;
+    font-weight: bolder;
+    color: darkgreen;
+    padding: 10px 10px 10px 10px;
+}
+.message-box-content {
+    font-size: 20px;
+    color: black;
+    font-weight: bolder;
+    padding: 10px 20px 10px 20px;
+}
+.message-box button {
+    width: 25%;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: darkgreen;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.message-box button:hover {
+    background-color: #4CAF50;
+}

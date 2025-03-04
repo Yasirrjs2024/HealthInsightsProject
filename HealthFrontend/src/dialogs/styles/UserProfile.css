@@ -1,0 +1,78 @@
+/* UserProfile.css */
+.user-profile {
+    margin: 10px auto;
+    width: 85%;
+    padding: 5px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+}
+
+.user-profile h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #284b63;
+}
+
+.user-profile table {
+    width: 100%;
+    margin-bottom: 5px;
+    border-collapse: collapse;
+}
+
+.user-profile th,
+.user-profile td {
+    text-align: left;
+    padding: 8px;
+}
+
+.user-profile th {
+    width: 30%;
+    color: #284b63;
+}
+
+.user-profile td {
+    color: #333;
+}
+
+.user-profile .form-group {
+    display: flex; /* Add flex layout */
+    flex-direction: column; /* Stack label and input vertically */
+    align-items: flex-start; /* Align label and input to the left */
+    width: 90%; /* Reduce width of the form group */
+    max-width: 400px; /* Limit maximum width of the form group */
+    margin: 0 auto; /* Center the form group in the container */
+}
+
+.user-profile label {
+    font-weight: bold;
+    color: #284b63;
+    display: block;
+    margin-bottom: 5px;
+    width: 100%; /* Make label match the form-group width */
+}
+
+.user-profile input {
+    width: 100%; /* Adjust to fit the form group width */
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.user-profile button {
+    background-color: #284b63;
+    color: white;
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.user-profile button:hover {
+    background-color: #4CAF50;
+}

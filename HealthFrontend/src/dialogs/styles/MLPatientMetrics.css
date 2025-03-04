@@ -1,0 +1,118 @@
+/* MLPatientMetrics.css */
+.ml-patient-metrics {
+    margin: 5px auto;
+    width: 80%;
+    padding: 10px;
+    border: 2px solid darkgreen;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Input Fields */
+.ml-patient-metrics .metric-inputs {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 90%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.metric-inputs label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.metric-inputs input {
+    flex: 1;
+    padding: 8px;
+    margin-left: 5px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+.analyze-button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+.analyze-button, .send-button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.results-section {
+    width: 90%;
+    max-width: 500px;
+    text-align: left; /* Align text to the left */
+    margin-top: 5px;
+}
+
+.trends-display {
+    font-size: 16px;
+    font-weight: bold;
+    color: blueviolet;
+    margin-top: 0;  /* Removes extra top space */
+    margin-bottom: 5px;
+    line-height: 1.4;  /* Adjusts spacing for readability */
+}
+
+.results-section p {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.edit-box1 {
+    width: 100%;
+    height: 120px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    padding: 8px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    background-color: #f8d7da;
+    resize: none;
+    white-space: pre-wrap; /* Preserve new lines */
+}
+.edit-box2 {
+    width: 100%;
+    height: 350px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    padding: 8px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    background-color: #e6ffe6;
+    resize: none;
+    white-space: pre-wrap; /* Preserve new lines */
+}
+
+/* Modal fix to ensure close button is visible */
+.modal-content {
+    max-height: 90vh;
+    width: 60vw;
+    overflow-y: auto;
+    padding: 10px;
+    position: relative;
+}

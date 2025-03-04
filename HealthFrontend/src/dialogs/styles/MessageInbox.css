@@ -1,0 +1,119 @@
+/* MessageInbox.css */
+.message-inbox {
+    padding: 10px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 97%; /* Ensure it fits in the modal */
+    max-height: 80vh; /* Prevent modal overflow */
+    display: flex;
+    flex-direction: column;
+}
+
+.message-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center elements */
+    justify-content: center;
+    margin-bottom: 10px;
+    width: 100%; /* Ensure full width */
+}
+
+.message-controls select {
+    width: 60%;
+    max-width: 500px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+.message-controls textarea {
+    width: 80%; /* Make input fields take up more width */
+    max-width: 500px; /* Optional: Set a max width */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    height: 50px; /* Increase height for better text input */
+    resize: vertical; /* Allow resizing only vertically */
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;  /* Aligns buttons in the same row */
+    gap: 10px;  /* Adds space between buttons */
+    margin-top: 5px;
+}
+
+.message-controls button {
+    padding: 10px;
+    background-color: darkgreen;
+    width: 40%;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+    display: block;
+    margin: 10px auto; /* Ensure button is centered */
+}
+
+.message-controls button:hover {
+    background: #c9302c;
+}
+
+/* Scrollable Message List */
+.message-list {
+    flex: 1; /* Fill remaining space */
+    overflow-y: auto;
+    max-height: 50vh; /* Ensure it scrolls within the modal */
+    padding-right: 5px;
+}
+
+.message-list ul {
+    list-style: none;
+    padding: 0;
+}
+
+.message-list li {
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+}
+
+.message-list li.sent {
+    background: #d4edda;
+    text-align: right;
+}
+
+.message-list li.received {
+    background: #f8d7da;
+    text-align: left;
+}
+
+.message-list li p {
+    margin: 0;
+    font-size: 14px;
+}
+
+.message-list li span {
+    display: block;
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+}
+
+.modal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 10px;
+    position: relative;
+}
