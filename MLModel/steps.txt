@@ -1,0 +1,11 @@
+1) create Flask project(ml_service) in IntelliJ
+2) create new folders: raw_data and model
+
+
+
+
+
+
+
+
+
