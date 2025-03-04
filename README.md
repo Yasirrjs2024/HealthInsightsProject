@@ -1,4 +1,5 @@
 Secure Health Insights System
+
 A full-stack web application for real-time health data analysis, anomaly detection, and secure doctor-patient communication using Spring Boot (backend), React (frontend), and Flask (ML model integration).
 
 Key Features:
@@ -10,12 +11,17 @@ Key Features:
 6. API Integration – Tested with Postman for seamless backend-frontend-ML communication
 
 Tech Stack:
+
 Frontend: React (Chart.js, Axios)
+
 Backend: Spring Boot (REST API, MySQL, JWT Auth)
+
 Machine Learning: Flask, Scikit-learn, Python
+
 Database: MySQL
 
 How to Run Locally:
+
 1️⃣ Backend: Run Spring Boot at http://localhost:8080
 
 2️⃣ Frontend: Start React app at http://localhost:3000
