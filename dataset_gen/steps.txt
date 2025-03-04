@@ -1,0 +1,4 @@
+- use Anaconds / jupyter lab to generate 2 files:
+health_dataset.csv
+health_test_dataset.csv
+- use these files in Flask project (ml_service) in folder raw_data
