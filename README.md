@@ -11,11 +11,8 @@ Key Features:
 
 Tech Stack:
 Frontend: React (Chart.js, Axios)
-
 Backend: Spring Boot (REST API, MySQL, JWT Auth)
-
 Machine Learning: Flask, Scikit-learn, Python
-
 Database: MySQL
 
 How to Run Locally:
